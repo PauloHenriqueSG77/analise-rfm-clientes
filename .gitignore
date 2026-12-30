@@ -1,0 +1,11 @@
+# Base por cliente: ids anonimizados, mas não publico linha a linha.
+# Só o resumo agregado (results/resumo_segmentos.csv) vai para o GitHub.
+results/rfm_clientes.csv
+# Gráfico binário gerado pelo script; no repo vai a versão SVG.
+results/segmentos.png
+# Dados brutos da Olist e caches
+data/
+*.zip
+__pycache__/
+.pytest_cache/
+.env

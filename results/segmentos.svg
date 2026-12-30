@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="460" viewBox="0 0 1100 460" font-family="system-ui,sans-serif">
+<rect width="1100" height="460" fill="#17131F"/>
+<text x="30" y="30" font-size="13" fill="#8f86a3">RFM Olist · referência 30/08/2018 · 93.357 clientes</text>
+<text x="30" y="70" font-size="19" font-weight="700" fill="#F5F1EA">Clientes por segmento</text>
+<text x="30" y="107" font-size="14" fill="#B8B0C4">Em risco valiosos</text>
+<rect x="30" y="112" width="151" height="16" rx="4" fill="#F97316"/>
+<text x="189" y="125" font-size="13" fill="#F5F1EA">14.535</text>
+<text x="30" y="157" font-size="14" fill="#B8B0C4">Regulares</text>
+<rect x="30" y="162" width="300" height="16" rx="4" fill="#F97316"/>
+<text x="338" y="175" font-size="13" fill="#F5F1EA">28.918</text>
+<text x="30" y="207" font-size="14" fill="#B8B0C4">Novos</text>
+<rect x="30" y="212" width="187" height="16" rx="4" fill="#F97316"/>
+<text x="225" y="225" font-size="13" fill="#F5F1EA">18.051</text>
+<text x="30" y="257" font-size="14" fill="#B8B0C4">Potenciais valiosos</text>
+<rect x="30" y="262" width="75" height="16" rx="4" fill="#F97316"/>
+<text x="113" y="275" font-size="13" fill="#F5F1EA">7.240</text>
+<text x="30" y="307" font-size="14" fill="#B8B0C4">Hibernando</text>
+<rect x="30" y="312" width="237" height="16" rx="4" fill="#F97316"/>
+<text x="275" y="325" font-size="13" fill="#F5F1EA">22.808</text>
+<text x="30" y="357" font-size="14" fill="#B8B0C4">Campeões</text>
+<rect x="30" y="362" width="10" height="16" rx="4" fill="#F97316"/>
+<text x="48" y="375" font-size="13" fill="#F5F1EA">989</text>
+<text x="30" y="407" font-size="14" fill="#B8B0C4">Fiéis</text>
+<rect x="30" y="412" width="8" height="16" rx="4" fill="#F97316"/>
+<text x="46" y="425" font-size="13" fill="#F5F1EA">816</text>
+<text x="580" y="70" font-size="19" font-weight="700" fill="#F5F1EA">% da receita por segmento</text>
+<text x="580" y="107" font-size="14" fill="#B8B0C4">Em risco valiosos</text>
+<rect x="580" y="112" width="300" height="16" rx="4" fill="#DC2626"/>
+<text x="888" y="125" font-size="13" fill="#F5F1EA">29,24%</text>
+<text x="580" y="157" font-size="14" fill="#B8B0C4">Regulares</text>
+<rect x="580" y="162" width="235" height="16" rx="4" fill="#DC2626"/>
+<text x="823" y="175" font-size="13" fill="#F5F1EA">22,90%</text>
+<text x="580" y="207" font-size="14" fill="#B8B0C4">Novos</text>
+<rect x="580" y="212" width="196" height="16" rx="4" fill="#DC2626"/>
+<text x="784" y="225" font-size="13" fill="#F5F1EA">19,12%</text>
+<text x="580" y="257" font-size="14" fill="#B8B0C4">Potenciais valiosos</text>
+<rect x="580" y="262" width="146" height="16" rx="4" fill="#DC2626"/>
+<text x="734" y="275" font-size="13" fill="#F5F1EA">14,23%</text>
+<text x="580" y="307" font-size="14" fill="#B8B0C4">Hibernando</text>
+<rect x="580" y="312" width="111" height="16" rx="4" fill="#DC2626"/>
+<text x="699" y="325" font-size="13" fill="#F5F1EA">10,79%</text>
+<text x="580" y="357" font-size="14" fill="#B8B0C4">Campeões</text>
+<rect x="580" y="362" width="24" height="16" rx="4" fill="#DC2626"/>
+<text x="612" y="375" font-size="13" fill="#F5F1EA">2,38%</text>
+<text x="580" y="407" font-size="14" fill="#B8B0C4">Fiéis</text>
+<rect x="580" y="412" width="14" height="16" rx="4" fill="#DC2626"/>
+<text x="602" y="425" font-size="13" fill="#F5F1EA">1,32%</text>
+<text x="1070" y="448" font-size="11" fill="#8f86a3" text-anchor="end">oguro</text>
+</svg>
